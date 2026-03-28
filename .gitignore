@@ -1,0 +1,18 @@
+# OpenCode workspace files
+.opencode/
+opencode.json
+AGENTS.md
+
+# Development artifacts
+*.png.bak
+chat-screenshot.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
